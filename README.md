@@ -436,6 +436,7 @@ A categorized community-driven collection of high-quality, awesome [LÖVE](http:
 
 ## Distribution
 *Tools and templates for distributing LÖVE games*
+
 * [AppImageKit](https://github.com/AppImage/AppImageKit) - Using AppImageKit you can package LÖVE games as AppImages that run on common Linux-based operating systems, such as RHEL, CentOS, Ubuntu, Fedora, Debian and derivatives; one game = one file.
 * [boon](https://github.com/camchenry/boon) - Multi-platform, easy to use tool supporting Windows, macOS, Linux.
 * [LÖVE Actions](https://github.com/love-actions) - Build & deploy cross-platform game packages on all popular platforms. Supports Android, iOS, Linux, macOS, Windows.
@@ -449,6 +450,7 @@ A categorized community-driven collection of high-quality, awesome [LÖVE](http:
 * [Love-Snap-Template](https://github.com/popey/love-snap-template) - A template for packaging LÖVE games for distribution in the Snappy Store.
 * [lover](https://github.com/Wolfyxon/lover) - Bringing the joys of rust's package manager (`Cargo`) to love.
 * [lovesfx](https://github.com/tpimh/lovesfx) - Packs love games in a single file for windows.
+* [luv-cli](https://github.com/iamllcoolray/luv-cli) - A command-line package manager for LÖVE2D projects written in Perl.
 * [makelove](https://github.com/pfirsich/makelove) - Advanced multi-platform tool to fuse your game written in Python 3. Supports Windows and Linux with AppImage.
 
 ## Related
