@@ -18,6 +18,9 @@ timeout = 30
 # Maximum number of concurrent requests
 max_concurrency = 32
 
+# Love2D WebIDE intermittently times out on GitHub Actions runners.
+exclude = ['^https://love\.ivie\.codes/?$']
+
 # Exclude all private IPs and localhost
 exclude_private = true
 exclude_loopback = true
