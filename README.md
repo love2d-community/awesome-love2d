@@ -119,6 +119,7 @@ A categorized community-driven collection of high-quality, awesome [LÖVE](http:
 * [Resolution Solution](https://github.com/grif-on/love2d_resolution_solution) - Scale library, that help you add resolution support to your games!
 * [Runtime-TextureAtlas](https://github.com/EngineerSmith/Runtime-TextureAtlas) - Texture atlas packer and renderer at runtime; no external tools.
 * [Shöve](https://github.com/Oval-Tutu/shove) - A powerful resolution-handler and rendering library for LÖVE.
+* [SpriteSheetGen](https://spritesheetgen.com/) - Browser-based sprite sheet maker and cutter that packs frames into grid sheets and writes TexturePacker-style JSON; no upload, no sign-up
 * [Sölar](https://github.com/JanWerder/soelar) - A fairly simple solar system simulator.
 * [Sunscreen](https://github.com/challacade/sunscreen) - A small, dependency-free virtual-resolution helper for LÖVE.
 * [svglover](https://github.com/globalcitizen/svglover) - Library to import and display simple SVGs in LÖVE.
